@@ -4,12 +4,12 @@
 
 **Assume the plan failed. Work backwards to why.**
 
-[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://adineo-cmd2.github.io/premortem-engine/)
+[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://zenithal-410.github.io/premortem-engine/)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd2/premortem-engine?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd2/premortem-engine/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd2/premortem-engine?style=flat)](https://github.com/adineo-cmd2/premortem-engine/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-410/premortem-engine?style=flat&logo=github&label=stars)](https://github.com/zenithal-410/premortem-engine/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-410/premortem-engine?style=flat)](https://github.com/zenithal-410/premortem-engine/commits)
 
-[Live site](https://adineo-cmd2.github.io/premortem-engine/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
+[Live site](https://zenithal-410.github.io/premortem-engine/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
 </div>
 
@@ -110,7 +110,7 @@ frontend/
 The frontend is a static build and deploys to GitHub Pages on every push
 to `main` through `.github/workflows/deploy.yml`:
 
-**https://adineo-cmd2.github.io/premortem-engine/**
+**https://zenithal-410.github.io/premortem-engine/**
 
 The backend is not part of that deployment. Run it yourself, then point the
 frontend's API base at it.
@@ -118,16 +118,16 @@ frontend's API base at it.
 ## Part of the suite
 
 This app is one of ten independent rooms in
-**[Atrium](https://github.com/adineo-cmd2/atrium)**. Each room has its own
+**[Atrium](https://github.com/zenithal-410/atrium)**. Each room has its own
 backend, SQLite database, search index and frontend; the portal only links them.
 
-- [Policy Simulator](https://github.com/adineo-cmd2/policy-simulator) — models the outcome space.
-- [Counterfactual History](https://github.com/adineo-cmd2/counterfactual-history) — asks what else could have happened.
-- [Architecture Archaeologist](https://github.com/adineo-cmd2/architecture-archaeologist) — shows what the system really does.
+- [Policy Simulator](https://github.com/zenithal-410/policy-simulator) — models the outcome space.
+- [Counterfactual History](https://github.com/zenithal-410/counterfactual-history) — asks what else could have happened.
+- [Architecture Archaeologist](https://github.com/zenithal-410/architecture-archaeologist) — shows what the system really does.
 
 ## Contributing
 
 Issues and pull requests are welcome. For anything larger than a typo or a
 small fix, open an issue first so the approach can be agreed before the work.
 
-- Bugs and ideas: [issues](https://github.com/adineo-cmd2/premortem-engine/issues)
+- Bugs and ideas: [issues](https://github.com/zenithal-410/premortem-engine/issues)
